@@ -1,0 +1,17 @@
+{
+  "name": "clicky-web-agent",
+  "private": true,
+  "scripts": {
+    "dev:dashboard": "pnpm --filter @clicky/dashboard dev",
+    "dev:widget": "pnpm --filter @clicky/widget dev",
+    "build:dashboard": "pnpm --filter @clicky/dashboard build",
+    "build:widget": "pnpm --filter @clicky/widget build",
+    "build:types": "pnpm --filter @clicky/types build",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
